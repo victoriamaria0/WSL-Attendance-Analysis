@@ -41,7 +41,7 @@ The pivot tables:
 
 **Main vs Smaller column chart:** This chart compares the average attendance at Women's Super League matches played at main stadiums vs smaller stadiums, across all three seasons (2023-24 to 2025-26).
 
-![Attendance growth by club](WSL_Attendance_Growth_by_club.png)
+<img width="600" height="371" alt="WSL_Attendance_Growth_by_club png" src="https://github.com/user-attachments/assets/8008ede3-fe06-414b-b017-91d0c1fa8cec" />
 
 **Attendance growth by club diverging bar chart:** This chart illustrates each club's change in average home attendance between 2023-24 and 2025-26. The clubs are sorted from biggest rise to biggest fall, with green for growth and grey for decline.
 
